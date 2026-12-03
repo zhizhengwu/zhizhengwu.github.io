@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Daily Reading — Zhizheng Wu</title>
+    <link>https://drwuz.com/digest/</link>
+    <atom:link href="https://drwuz.com/digest/feed.xml" rel="self" type="application/rss+xml" />
+    <description>arXiv papers in speech and audio AI picked each day by Zhizheng Wu.</description>
+    <language>en</language>
+  </channel>
+</rss>
