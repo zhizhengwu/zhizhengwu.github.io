@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-02",
+  "summary": "Leaning toward interaction: full-duplex delegation, turn-taking and proactive speaking lead the list.",
+  "group": [],
+  "top": [
+    {
+      "id": "2612.02084",
+      "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+      "authors": "Luxin Xu et al. · Shanghai AI Lab",
+      "topic": "interaction",
+      "en": "A full-duplex audio-video model that hands long tasks to a background agent and keeps talking while it waits, then folds the result back in. Built on MiniCPM-o 4.5; top FD-Bench V1.5 aggregate (80.73) among the systems compared. A Hugging Face page is listed. The authors note latency is still above 1 s.",
+      "zh": "全双工音视频交互模型，可在继续对话的同时把耗时任务委派给后台 agent，结果再插回对话。基于 MiniCPM-o 4.5，在 FD-Bench V1.5 上以 80.73 位列所比较系统第一；论文列出了 Hugging Face 页面。作者承认响应延迟仍在 1 秒以上。"
+    },
+    {
+      "id": "2612.00514",
+      "title": "LFM3 Technical Report",
+      "authors": "Liquid AI Team",
+      "topic": "speech-llm",
+      "en": "An open-weight 2B-class family including Audio-2B and Omni-2B on a hybrid conv/attention backbone, plus LiquidCodec (74M parameters, 12.5 Hz), which encodes 361× faster than real time on one CPU thread. ASR, TTS and translation in 18 languages. Directly relevant to edge speech APIs.",
+      "zh": "开放权重的 2B 级模型家族，包含 Audio-2B 与 Omni-2B，共享卷积/注意力混合骨干；附带 74M 参数的 LiquidCodec（12.5 Hz），单 CPU 线程编码速度为实时的 361 倍。ASR、TTS、翻译覆盖 18 种语言，与端侧语音 API 业务直接相关。"
+    },
+    {
+      "id": "2612.01745",
+      "title": "Gvoice-Turn: Unified Streaming ASR and Word-Level Turn Detection with Interleaved Audio-Text LLMs",
+      "authors": "Hang Shao et al. · Gvoice, Tencent",
+      "topic": "interaction",
+      "en": "One small LLM does streaming ASR and labels every word complete, incomplete, backchannel, wait or idle, revising recent labels after a short delay. Teacher-forced word-level turn error 6.36 vs 12.79 for X2-Turn. Caveats: LLM-generated benchmark labels, mostly Chinese data, no release stated.",
+      "zh": "用一个小 LLM 同时完成流式 ASR 和逐词话轮状态预测（完成/未完成/附和/等待/空闲），并借少量后续 token 回改近期判断。teacher-forcing 设置下逐词话轮错误率 6.36，X2-Turn 为 12.79。注意：评测标签由 LLM 生成，数据以中文为主，未说明开源。"
+    },
+    {
+      "id": "2612.01296",
+      "title": "What Words Cannot Carry: Paralinguistic Listening Notes for On-Policy Speech Language Model Distillation",
+      "authors": "Qiyang Sun et al. · Imperial College London, TUM, JHU (incl. Björn Schuller, Berrak Sisman)",
+      "topic": "speech-llm",
+      "en": "Explains why distilling a transcript-only teacher into a speech LM penalises use of vocal cues, and fixes it by having the student write a short listening note that the teacher reads. EchoMind Level-2 (7B, gold notes): 67.8% with a transcript-only teacher vs 78.1% with a shared note. The second stage adds only small gains.",
+      "zh": "指出只看转写文本的教师在蒸馏语音大模型时会惩罚学生利用语气线索；解决办法是让学生先写一段“聆听笔记”，教师读笔记后再给目标。EchoMind Level-2（7B，金标准笔记）：仅转写教师 67.8%，共享笔记 78.1%。第二阶段增益较小。"
+    },
+    {
+      "id": "2612.01849",
+      "title": "Dr.EMO: De-biased Reward Optimization for Emotionally Expressive Text-to-Speech",
+      "authors": "Haishu Zhao et al. · Northeastern University; Kunming Univ. of Science and Technology",
+      "topic": "tts",
+      "en": "Off-the-shelf emotion recognisers agreed with humans on synthetic speech only 36–59% of the time; a reward model retrained on human-checked TTS output reaches 84%. In GRPO it lifts human-rated emotion success on CosyVoice2/3 from 57–62% to about 91%. 8K filtered utterances released.",
+      "zh": "现成情感识别模型在合成语音上与人工判断的一致率仅 36–59%；用人工核验的 TTS 数据重训的奖励模型达 84%。用于 GRPO 后，CosyVoice2/3 的人评情感成功率从 57–62% 提升到约 91%。公开了 8K 条筛选后的语音。"
+    },
+    {
+      "id": "2612.01575",
+      "title": "Xing-Audio4.0-ASR Technical Report",
+      "authors": "Bing Ma et al. · Xingchen AGI Lab, China Telecom",
+      "topic": "asr",
+      "en": "Frames ASR as instruction following (“generative speech recognition”: verbatim → normalised → semantic rewrite) and adds block-drafting speculative decoding (3.67–7.98× faster), dialects, diarisation and turn detection. API only; no weights.",
+      "zh": "把 ASR 定义为指令驱动的“生成式语音识别”（逐字→规范化→语义改写），并加入块级草稿推测解码（提速 3.67–7.98 倍）、方言、说话人日志和话轮检测。仅以 API 提供，无权重。"
+    },
+    {
+      "id": "2612.01740",
+      "title": "Query-Oriented and Reasoning-Aware Perception for Versatile Speech Understanding",
+      "authors": "Weidong Chen et al. · CUHK (incl. Helen Meng, Xixin Wu)",
+      "topic": "speech-llm",
+      "en": "An RL-trained perceiver decides what to listen for given the question and writes evidence for any frozen LLM reasoner; reward is final-answer correctness. Gains on MMAU, MMSU and MMAR, clearest with options hidden and open-ended. About 1.6 s per query; no release mentioned.",
+      "zh": "用强化学习训练一个“感知器”，根据问题决定听什么并写出证据描述，交给任意冻结的 LLM 推理；奖励来自最终答案是否正确。在 MMAU、MMSU、MMAR 上提升，隐藏选项和开放式设置下最明显。每次查询约 1.6 秒，未提及开源。"
+    },
+    {
+      "id": "2612.01594",
+      "title": "Can a Voice Change Its Medium? A 0.1%-Parameter Bridge Between Frozen Speech Giants",
+      "authors": "Shengjie Chen, Bohan Li",
+      "topic": "tts",
+      "en": "A tiny causal conv bridge lets a frozen TTS generator drive an unrelated frozen codec or vocoder. Qwen3-TTS into LiquidCodec: 1.18% error vs 1.03% native, with a 17.7× faster CPU decoding path. Uneven across pairs, automatic metrics only, full release “coming soon”.",
+      "zh": "用一个极小的因果卷积桥（约 0.1% 参数、80 ms 前瞻）让冻结的 TTS 生成器驱动另一套冻结的 codec 或声码器。Qwen3-TTS 接 LiquidCodec 错误率 1.18%（原生 1.03%），CPU 解码路径快 17.7 倍。不同组合效果差异大，只有自动指标，完整代码“即将发布”。"
+    },
+    {
+      "id": "2612.01470",
+      "title": "Speaker Separation via Audio Language Modeling",
+      "authors": "Luca A. Lanzendörfer et al. · ETH Zürich",
+      "topic": "asr",
+      "en": "Separation as autoregressive codec-token generation with a TTS LM (LLaSA-1B). Beats PixIT on DER and DNSMOS on LibriCSS and CallHome. Code, checkpoint and a 15k-hour, 7-language synthetic conversation set released. Interspeech 2026.",
+      "zh": "把说话人分离做成用 TTS 语言模型（LLaSA-1B）自回归生成各说话人的 codec token。在 LibriCSS 和 CallHome 上 DER 和 DNSMOS 优于 PixIT。代码、模型和 1.5 万小时七语种合成对话数据均已开源，Interspeech 2026 录用。"
+    },
+    {
+      "id": "2612.01017",
+      "title": "Proact-VL2: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction",
+      "authors": "Jingyu Tang et al. · UT Austin; Microsoft Research",
+      "topic": "interaction",
+      "en": "Decides every second whether to speak or stay silent while watching a stream, the same problem as proactive turn-taking in full-duplex agents. GRPO with a judge-based reward on 461 hours of data. Relies on one proprietary judge; no release stated.",
+      "zh": "在观看视频流时每秒决定说话还是沉默，本质上就是全双工 agent 的主动话轮问题。基于 461 小时数据，用 GRPO 和基于评审模型的奖励训练。依赖单一闭源评审模型，未说明开源。"
+    }
+  ],
+  "more": [
+    {
+      "id": "2612.01613",
+      "title": "Mureka-Synth: Unified Zero-Shot Synthesis of Singing Voices and Instruments",
+      "authors": "Yijin Xing et al. · Mureka AI",
+      "en": "A 1B flow-matching DiT for singing, speech and instruments in one latent space, with MIDI or F0 control, distilled to 2 sampling steps.",
+      "zh": "1B 流匹配 DiT 在同一潜空间中统一歌声、语音和乐器合成，支持 MIDI 或 F0 控制，蒸馏到 2 步采样。"
+    },
+    {
+      "id": "2612.01242",
+      "title": "Imagine, Don't Narrate: The Generative Bottleneck in World Models of Interaction Dynamics",
+      "authors": "Daniel Platnick et al.",
+      "en": "Predicts latent social state (trust, resistance) instead of generating text, fast enough to plan within one conversational turn. NeurIPS 2026.",
+      "zh": "预测潜在社交状态（信任、抗拒）而非生成文本，速度足以在一个对话轮次内完成规划。NeurIPS 2026 录用。"
+    },
+    {
+      "id": "2612.00553",
+      "title": "Aria-Structure: Methods for Structural Reasoning in Music",
+      "authors": "Dario Soatto et al. · Stanford",
+      "en": "A music model absorbs a user's interrupting theme and returns to the original within one decode, a close parallel to barge-in handling. Code and weights released.",
+      "zh": "音乐模型在一次解码中吸收用户插入的新主题再回到原主题，与语音打断（barge-in）处理高度相似。代码和权重已开源。"
+    },
+    {
+      "id": "2612.02368",
+      "title": "Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference",
+      "authors": "Marc Neumann",
+      "en": "The LLM is trained to run natively on a compressed sequence, a natural fit for long speech-token streams.",
+      "zh": "训练 LLM 直接在压缩后的序列上运行，天然适合很长的语音 token 流。"
+    },
+    {
+      "id": "2612.02036",
+      "title": "SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference",
+      "authors": "Lijie Yang et al. · Princeton, Amazon (incl. Tri Dao)",
+      "en": "Calibration-free 2–4-bit KV cache with measured throughput gains in vLLM, useful for serving long voice sessions.",
+      "zh": "无需校准的 2–4 bit KV 缓存，在 vLLM 中有实测吞吐提升，有助于长时语音会话服务。"
+    },
+    {
+      "id": "2612.02142",
+      "title": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
+      "authors": "Runguo Li et al.",
+      "en": "RL-tuned flow models lose diversity in the high-noise steps; skipping the RL adapter there is a cheap trick worth testing on flow-matching TTS.",
+      "zh": "RL 微调的流模型在高噪声步丢失多样性；在这些步骤跳过 RL adapter 的简单做法值得在流匹配 TTS 上试试。"
+    },
+    {
+      "id": "2612.00550",
+      "title": "Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression",
+      "authors": "Yaosheng Fu",
+      "en": "Adapts existing models to a chunk-compressed KV cache in 2,000 steps; works for hybrid models too.",
+      "zh": "2000 步短微调即可让现有模型在分块压缩的 KV 缓存上工作，混合架构同样适用。"
+    },
+    {
+      "id": "2612.02061",
+      "title": "Generative Curation Yields Bigger and Better Data for Pretraining LLMs",
+      "authors": "Michael J. Ryan et al. (incl. Percy Liang, Yejin Choi, Diyi Yang)",
+      "en": "An LLM following a written spec replaces heuristic web filtering; the same idea could curate speech corpora.",
+      "zh": "让 LLM 按书面规范取代启发式网页过滤，同样思路可用于语音语料筛选。"
+    },
+    {
+      "id": "2612.02442",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "authors": "Zezi Zeng et al. · code on Microsoft's GitHub",
+      "en": "A minimal harness (shell, own memory, budget meter) beats first-party harnesses with frontier models. Relevant to agent back-end design.",
+      "zh": "极简 harness（shell、自有记忆、预算表）在前沿模型上胜过各家官方 harness，可供设计 agent 后端参考。"
+    },
+    {
+      "id": "2612.00824",
+      "title": "UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis",
+      "authors": "Joonyong Park et al. · UTokyo, KAIST, AIST",
+      "en": "One released predictor for quality MOS, emotion-similarity MOS and perceived emotion, derived from a top VoiceMOS 2026 system.",
+      "zh": "一个开源模型同时预测音质 MOS、情感相似度 MOS 和感知情感，源自 VoiceMOS 2026 的头部系统。"
+    },
+    {
+      "id": "2612.01480",
+      "title": "DStyle: Reference-Guided Transfer of Real-World Acoustic Conditions for Robust Speech Processing",
+      "authors": "Jinming Zhang et al. · CUHK-Shenzhen, NTU (incl. Haizhou Li)",
+      "en": "Copies the noise, reverb, channel and codec conditions of an unlabeled real recording onto labeled clean speech: cheap in-domain data for ASR and enhancement.",
+      "zh": "把一段无标注真实录音的噪声、混响、信道和编解码条件迁移到有标注的干净语音上，低成本生成 ASR 和增强所需的域内数据。"
+    },
+    {
+      "id": "2612.01891",
+      "title": "TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use",
+      "authors": "Tianchi Liu et al. · Tether AI Research",
+      "en": "Pruned and distilled from Parakeet-TDT, with GGUF and Core ML builds under Apache 2.0. A reference point for on-device ASR.",
+      "zh": "由 Parakeet-TDT 剪枝蒸馏而来，提供 GGUF 和 Core ML 版本，Apache 2.0 许可，是端侧 ASR 的参照。"
+    },
+    {
+      "id": "2612.02238",
+      "title": "Robust LLM-based User Simulation With Trained Latent-State Dynamics",
+      "authors": "Martin Mladenov et al. (incl. Craig Boutilier)",
+      "en": "A principled latent-state user simulator that generalises to unseen agents, useful for evaluating dialogue agents.",
+      "zh": "有理论基础的潜状态用户模拟器，可泛化到未见过的 agent，适合评估对话 agent。"
+    },
+    {
+      "id": "2612.02332",
+      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "authors": "Weihao Tan et al.",
+      "en": "A real-time agent with two-timescale memory on one consumer GPU; its open serving design may carry over to always-on voice agents.",
+      "zh": "单张消费级 GPU 上运行的实时 agent，具双时间尺度记忆；其开源推理设计或可借鉴到常驻语音 agent。"
+    },
+    {
+      "id": "2612.01514",
+      "title": "Mighty Models, Terrible Teammates",
+      "authors": "George Kaissis, Florian A. Hölzl",
+      "en": "Measures how models under-inform collaborators even when the task succeeds; the same matters in human–agent voice handoffs.",
+      "zh": "衡量模型在任务成功时仍向协作方隐瞒关键信息的现象，与人机语音交接同样相关。"
+    },
+    {
+      "id": "2612.02052",
+      "title": "Reusable Latent Reward Interfaces for Diffusion Alignment",
+      "authors": "Yuwei Zhang et al.",
+      "en": "One reward model scores noisy latents across generators via a shared latent bridge; could transfer to aligning codec-latent TTS.",
+      "zh": "通过共享潜空间桥，一个奖励模型即可给不同生成器的带噪潜变量打分，思路可迁移到基于 codec 潜变量的 TTS 对齐。"
+    },
+    {
+      "id": "2612.01443",
+      "title": "Depth-Wise Reasoning Trajectory Alignment for Extending Large Language Models to Speech",
+      "authors": "Weidong Chen et al. · CUHK",
+      "en": "Aligns layer-by-layer hidden states for speech input with those for the text equivalent, to shrink the modality gap and text forgetting.",
+      "zh": "让语音输入的逐层隐状态与对应文本一致，以缩小模态差距并减少文本能力遗忘。"
+    },
+    {
+      "id": "2612.00940",
+      "title": "Speculate Wide, Answer Narrow: Lossless Speculative Tool Execution for Reasoning Agents",
+      "authors": "Zihe Song et al.",
+      "en": "Hides tool latency during reasoning; maps onto delegation latency in voice agents.",
+      "zh": "在推理期间隐藏工具调用延迟，对应语音 agent 的任务委派延迟问题。"
+    },
+    {
+      "id": "2612.00577",
+      "title": "Zero-Data On-Policy Self-Evolution of Large Language Models",
+      "authors": "Jiashuo Sun et al.",
+      "en": "The model writes its own problems and teacher-only hints for self-distillation, with no curated data.",
+      "zh": "模型自己出题并写只给教师看的提示用于自蒸馏，无需人工整理数据。"
+    },
+    {
+      "id": "2612.01625",
+      "title": "Learning to Reason More Implicitly Improves Explicit Reasoning on Harder Problems",
+      "authors": "Yupei Du et al.",
+      "en": "Step dropout during chain-of-thought training improves generalisation to harder problems.",
+      "zh": "在思维链训练中随机丢弃步骤，提升对更难问题的泛化。"
+    },
+    {
+      "id": "2612.02058",
+      "title": "Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning",
+      "authors": "Runguo Li et al.",
+      "en": "Separates weight lag from engine mismatch in off-policy RL and detects each online; relevant to RL with quantised rollouts.",
+      "zh": "区分离策略 RL 中的权重滞后与推理引擎差异，并给出在线检测方法，与量化 rollout 的 RL 相关。"
+    },
+    {
+      "id": "2612.00779",
+      "title": "Dynamic Processing During Generation: Quality Checking and Rewind in the LLM Inference Server",
+      "authors": "Liwei Zhang et al.",
+      "en": "The server checks each generated paragraph and rewinds cheaply via the prefix cache; an idea for streaming speech generation.",
+      "zh": "服务端逐段检查生成内容，借前缀缓存低成本回退重写，可借鉴到流式语音生成。"
+    },
+    {
+      "id": "2612.02307",
+      "title": "Compressing Gated DeltaNet States with a Shared Value Basis and an Adaptive Residual",
+      "authors": "Ivan Krivorotov et al.",
+      "en": "Compresses per-request recurrent state, which matters when serving many concurrent streaming sessions.",
+      "zh": "按请求压缩循环状态，对同时服务大量流式会话很重要。"
+    },
+    {
+      "id": "2612.02240",
+      "title": "The Harm Audits Can't See: How Reward-Model Bias Reaches Users",
+      "authors": "Xiaoyang Wang et al.",
+      "en": "Reward models pick worse answers for dialect (AAVE) speakers even when score-level audits look fine; relevant to fairness in spoken interfaces.",
+      "zh": "即使分数层面的审计看起来正常，奖励模型为方言（AAVE）使用者挑出的答案实际更差，关系到语音界面的公平性。"
+    },
+    {
+      "id": "2612.01343",
+      "title": "BA: Right Words, Wrong Dialect. Standard Metrics Pick the Wrong Model for Egyptian Arabic Voice Cloning",
+      "authors": "Mahmoud Alyosify",
+      "en": "CER, speaker similarity and predicted MOS all chose a model that fails the dialect, per listeners and two classifiers. An evaluation caution.",
+      "zh": "CER、说话人相似度和预测 MOS 都选中了一个方言不对的模型，听者和两个分类器均不认可，是评测上的警示。"
+    },
+    {
+      "id": "2612.01143",
+      "title": "From Traces to Work Representations: Supporting Sensemaking of Long-Horizon AI Agent Work",
+      "authors": "Chengbo Zheng et al.",
+      "en": "An interface study on how users catch up on delegated agent work; relevant to how a voice agent reports back.",
+      "zh": "研究用户如何快速理解委派给 agent 的工作，与语音 agent 汇报完成情况相关。"
+    },
+    {
+      "id": "2612.00474",
+      "title": "Setting the Tone: An Observational Study of Style Cues in Human–AI Co-Writing",
+      "authors": "Connie Hsueh et al.",
+      "en": "Across 355K Copilot conversations the assistant sets the stylistic agenda more than users do; useful for voice persona design.",
+      "zh": "基于 35.5 万条 Copilot 对话，助手比用户更多地主导写作风格，对语音人设设计有参考价值。"
+    },
+    {
+      "id": "2612.01699",
+      "title": "Delivered Sooner: Learned Brevity Travels With a Reasoning Model's Feed-Forward Weights",
+      "authors": "Alexander Boesgaard Lorup",
+      "en": "Brevity training lives mostly in the MLP weights: a cheap transplant idea for latency-sensitive models.",
+      "zh": "简洁性训练的效果主要存于 MLP 权重，对延迟敏感的模型是一种低成本移植思路。"
+    },
+    {
+      "id": "2612.02380",
+      "title": "Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes",
+      "authors": "Liang Yue, Eric A. Vance",
+      "en": "Shared errors across models trace back to answer keys, teachers and graders; relevant to LLM-judge evaluation of speech systems.",
+      "zh": "模型之间的共同错误主要源自答案键、教师和评审，关系到用 LLM 评审语音系统。"
+    },
+    {
+      "id": "2612.02437",
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "authors": "Caroline Choi et al. (incl. Ludwig Schmidt, Tengyu Ma)",
+      "en": "Expert-prompted LLM umpires simulate the outcomes of open-ended decisions, an evaluation idea for long-horizon assistants.",
+      "zh": "由专家提示的 LLM “裁判”模拟开放式决策的后果，是评估长程助手的一种思路。"
+    }
+  ]
+}
