@@ -458,3 +458,45 @@ html.zh .lang-switch [data-lang="zh"] { color: var(--ink); font-weight: 600; }
 
 /* Talks list under the interview video */
 .entries.talks { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--rule); }
+
+/* ---------- Daily Reading (digest/) ---------- */
+.day-nav {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 12px;
+  padding: 20px 0;
+  font-size: 14px;
+}
+.day-nav-top { border-bottom: 1px solid var(--rule); }
+.day-nav-bottom { padding-bottom: 8px; }
+.day-nav a { color: var(--muted); text-decoration: none; }
+.day-nav a:hover { color: var(--ink); }
+.day-nav a[rel="next"] { text-align: right; }
+.digest-head { padding-top: 56px; }
+.digest-head .eyebrow { margin-bottom: 18px; }
+.digest-head .lede { max-width: 34em; }
+.digest-subscribe { margin: 22px 0 0; font-size: 15px; }
+.digest-papers .why { margin-top: 8px; font-size: 16px; color: var(--ink); line-height: 1.6; }
+.digest-papers .tags { margin-top: 8px; }
+.digest-papers li.pick {
+  margin: 0 0 8px;
+  padding: 4px 0 22px 20px;
+  border-left: 3px solid var(--accent);
+}
+.digest-papers li.pick + li { border-top: 1px solid var(--rule); }
+.digest-papers .pick-label {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.digest-papers .pick h3 { font-size: 23px; line-height: 1.3; }
+.digest-papers .pick .why { font-family: var(--serif); font-size: 18px; }
+@media (max-width: 820px) {
+  .digest-head { padding-top: 32px; }
+  .day-nav { grid-template-columns: 1fr 1fr; }
+  .day-nav > a[href="./"] { grid-column: 1 / -1; grid-row: 2; }
+  .digest-papers .pick { padding-left: 14px; }
+}
