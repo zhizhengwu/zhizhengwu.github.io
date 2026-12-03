@@ -18,14 +18,17 @@ Each day is one JSON file, _digest/data/YYYY-MM-DD.json (the arXiv announcement 
   topic    one of: interaction, speech-llm, tts, asr
   en, zh   why the paper was picked, in English and Simplified Chinese
 
-The script rewrites everything in digest/ that it owns: one page per day (digest/YYYY-MM-DD.html),
-the archive (digest/index.html) and the RSS feed (digest/feed.xml). It changes nothing else.
+The script rewrites everything in digest/ that it owns: one page per day in a folder per month
+(digest/YYYY-MM/YYYY-MM-DD.html), the archive (digest/index.html) and the RSS feed (digest/feed.xml).
+Day pages from before the month folders (digest/YYYY-MM-DD.html) are kept as redirects to their new
+address. It changes nothing else.
 """
 
 import datetime as dt
 import html
 import json
 import pathlib
+import shutil
 import sys
 from collections import Counter, OrderedDict
 from email.utils import format_datetime
@@ -158,14 +161,19 @@ def section(sid, en, zh, items):
 """
 
 
+def day_path(day):
+    """Path of a day page inside digest/, e.g. 2026-12/2026-12-02.html."""
+    return f"{day['date'][:7]}/{day['date']}.html"
+
+
 def day_nav(prev_day, next_day, where):
-    prev_link = (f'<a href="{prev_day["date"]}.html" rel="prev">← {long_date(prev_day["d"])}</a>'
+    prev_link = (f'<a href="../{day_path(prev_day)}" rel="prev">← {long_date(prev_day["d"])}</a>'
                  if prev_day else '<span></span>')
-    next_link = (f'<a href="{next_day["date"]}.html" rel="next">{long_date(next_day["d"])} →</a>'
+    next_link = (f'<a href="../{day_path(next_day)}" rel="next">{long_date(next_day["d"])} →</a>'
                  if next_day else '<span></span>')
     return f"""        <nav class="day-nav day-nav-{where}" aria-label="Other days">
           {prev_link}
-          <a href="./">{bi("All digests", "全部日期")}</a>
+          <a href="../">{bi("All digests", "全部日期")}</a>
           {next_link}
         </nav>
 """
@@ -182,7 +190,7 @@ def build_day(day, prev_day, next_day):
     title_en = f"Daily Reading, {d.day} {MONTHS[d.month - 1]} {d.year} — Zhizheng Wu"
     title_zh = f"每日论文 {d.year}年{d.month}月{d.day}日 — 武执政"
     desc = day.get("summary") or f"arXiv papers picked on {day['date']}."
-    out = head(title_en, title_zh, desc, f"{SITE}/digest/{day['date']}.html", "../")
+    out = head(title_en, title_zh, desc, f"{SITE}/digest/{day_path(day)}", "../../")
     out += '\n      <main id="main">\n'
     out += day_nav(prev_day, next_day, "top")
     out += f"""        <header class="page-head digest-head">
@@ -196,7 +204,7 @@ def build_day(day, prev_day, next_day):
     out += section("more", "30 more to read", "延伸阅读", [paper(p, tags=False) for p in day.get("more", [])])
     out += "\n" + day_nav(prev_day, next_day, "bottom")
     out += "      </main>\n"
-    out += foot("../")
+    out += foot("../../")
     return out
 
 
@@ -240,7 +248,7 @@ def build_index(days):
             rows.append(f"""              <li>
                 <time datetime="{day['date']}">{short_date(day['d'])}</time>
                 <div>
-                  <h3><a href="{day['date']}.html">{headline}</a></h3>
+                  <h3><a href="{day_path(day)}">{headline}</a></h3>
                   <p>{meta}</p>
                 </div>
               </li>
@@ -263,7 +271,7 @@ def build_feed(days):
     items = []
     for day in list(reversed(days))[:FEED_ITEMS]:
         d = day["d"]
-        url = f"{SITE}/digest/{day['date']}.html"
+        url = f"{SITE}/digest/{day_path(day)}"
         when = dt.datetime(d.year, d.month, d.day, 12, 0, tzinfo=dt.timezone.utc)
         lines = []
         if day.get("summary"):
@@ -311,21 +319,51 @@ def load_days():
     return days
 
 
+def redirect(day):
+    url = f"{SITE}/digest/{day_path(day)}"
+    return f"""<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Daily Reading, {day['date']}</title>
+    <link rel="canonical" href="{url}" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="refresh" content="0; url={day_path(day)}" />
+  </head>
+  <body><p><a href="{day_path(day)}">Daily Reading, {day['date']}</a></p></body>
+</html>
+"""
+
+
 def main():
     days = load_days()
     OUT.mkdir(exist_ok=True)
-    keep = {"index.html", "feed.xml"}
+    keep = set()
+    by_date = {day["date"]: day for day in days}
     for i, day in enumerate(days):
         prev_day = days[i - 1] if i > 0 else None
         next_day = days[i + 1] if i + 1 < len(days) else None
-        name = f"{day['date']}.html"
-        (OUT / name).write_text(build_day(day, prev_day, next_day), encoding="utf-8")
-        keep.add(name)
+        path = OUT / day_path(day)
+        path.parent.mkdir(exist_ok=True)
+        path.write_text(build_day(day, prev_day, next_day), encoding="utf-8")
+        keep.add(day_path(day))
     (OUT / "index.html").write_text(build_index(days), encoding="utf-8")
     (OUT / "feed.xml").write_text(build_feed(days), encoding="utf-8")
+    # Pages from before the month folders stay as redirects, so old links keep working.
     for f in OUT.glob("????-??-??.html"):
-        if f.name not in keep:
+        if f.stem in by_date:
+            f.write_text(redirect(by_date[f.stem]), encoding="utf-8")
+        else:
             f.unlink()
+    # Remove day pages (and empty month folders) whose data file is gone.
+    for month in OUT.glob("????-??"):
+        if not month.is_dir():
+            continue
+        for f in month.glob("*.html"):
+            if f"{month.name}/{f.name}" not in keep:
+                f.unlink()
+        if not any(month.iterdir()):
+            shutil.rmtree(month)
     print(f"Built {len(days)} day page(s), digest/index.html and digest/feed.xml")
 
 
