@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en" data-title-zh="每日论文 2026年12月8日 — 武执政">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Reading, 8 December 2026 — Zhizheng Wu</title>
+    <meta name="description" content="Leaning toward interaction: full-duplex hallucination, context-aware turn-taking and audio-visual duplex evaluation lead the list." />
+    <link rel="canonical" href="https://drwuz.com/digest/2026-12/2026-12-08.html" />
+    <link rel="alternate" type="application/rss+xml" title="Daily Reading — Zhizheng Wu" href="https://drwuz.com/digest/feed.xml" />
+    <meta property="og:title" content="Daily Reading, 8 December 2026 — Zhizheng Wu" />
+    <meta property="og:description" content="Leaning toward interaction: full-duplex hallucination, context-aware turn-taking and audio-visual duplex evaluation lead the list." />
+    <meta property="og:image" content="https://drwuz.com/og.png?v=2" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="../../favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="../../icon-192.png" />
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
+    <script>(function(){var l=null;try{var q=new URLSearchParams(location.search).get("lang");if(q==="zh"||q==="en"){l=q;try{localStorage.setItem("lang",q)}catch(e){}}else{try{l=localStorage.getItem("lang")}catch(e){}}}catch(e){}if(l==="zh"){var d=document.documentElement;d.classList.add("zh");d.lang="zh-Hans";d.dataset.titleEn=document.title;if(d.dataset.titleZh)document.title=d.dataset.titleZh;}})();</script>
+    <link rel="stylesheet" href="../../site.css?v=20261203" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page">
+      <header class="topbar">
+        <a class="mark" href="../../index.html"><span class="en">Zhizheng Wu</span><span class="zh">武执政</span></a>
+        <nav aria-label="Site">
+          <a href="../../index.html#research"><span class="en">Research</span><span class="zh">研究</span></a>
+          <a href="../../publications.html"><span class="en">Publications</span><span class="zh">论文</span></a>
+          <a href="../../group.html"><span class="en">Group</span><span class="zh">团队</span></a>
+          <a href="../../teaching.html"><span class="en">Teaching</span><span class="zh">教学</span></a>
+          <a href="../../news.html"><span class="en">News</span><span class="zh">动态</span></a>
+          <a href="../../digest/" aria-current="page"><span class="en">Daily Reading</span><span class="zh">每日论文</span></a>
+          <a href="../../index.html#contact"><span class="en">Contact</span><span class="zh">联系</span></a>
+                  <span class="lang-switch" role="group" aria-label="Language / 语言"><button type="button" data-lang="en">English</button><span aria-hidden="true">/</span><button type="button" data-lang="zh">中文</button></span>
+        </nav>
+      </header>
+
+      <main id="main">
+        <nav class="day-nav day-nav-top" aria-label="Other days">
+          <a href="../2026-12/2026-12-02.html" rel="prev">← <span class="en">2 December 2026</span><span class="zh">2026年12月2日</span></a>
+          <a href="../"><span class="en">All digests</span><span class="zh">全部日期</span></a>
+          <span></span>
+        </nav>
+        <header class="page-head digest-head">
+          <p class="eyebrow"><span class="en">Daily Reading</span><span class="zh">每日论文</span> · <span class="en">40 papers</span><span class="zh">40 篇论文</span></p>
+          <h1><span class="en">8 December 2026</span><span class="zh">2026年12月8日</span></h1>
+          <p class="lede">Leaning toward interaction: full-duplex hallucination, context-aware turn-taking and audio-visual duplex evaluation lead the list.</p>
+        </header>
+
+        <section class="section" aria-labelledby="top">
+          <h2 id="top"><span class="en">Top 10</span><span class="zh">十佳</span></h2>
+          <div class="section-body">
+            <ol class="pubs digest-papers">
+              <li class="pick">
+                <p class="pick-label">★ <span class="en">Pick of the day</span><span class="zh">今日首选</span></p>
+<h3><a href="https://arxiv.org/abs/2612.08536">HalluFDB: Benchmarking Hallucinations and Interactive Behavior in Full-Duplex Models</a></h3>
+                <p class="authors">Zhisheng Zhang et al. · Tsinghua University &amp; Alibaba Group · <a href="https://arxiv.org/abs/2612.08536">arXiv:2612.08536</a></p>
+                <p class="why"><span class="en">A new angle on full-duplex evaluation: 2,000 English-Chinese attack-control pairs test whether a model invents unheard events or unspoken content, and separately whether it speaks, stops or stays silent at the right moments. Across 10 models (six open, four commercial) hallucination is common: even when a model answers the matched control correctly, it still hallucinates on 56.28% of the English attacks, and average silence accuracy is 1.33%. The scenarios are synthesized and scoring relies on ASR, alignment and an LLM judge, as the authors note.</span><span class="zh">从新的角度评测全双工模型：用 2,000 组中英文“攻击-对照”样本，检验模型是否会编造没听到的事件或没说过的内容，并单独评估它能否在正确时机开口、停下或保持沉默。在 10 个模型（6 个开源、4 个商用）上，幻觉普遍存在：即使模型答对了对照样本，在对应的英文攻击样本上仍有 56.28% 出现幻觉，平均静默正确率只有 1.33%。作者指出，场景由合成生成，打分依赖 ASR、对齐和 LLM 评审。</span></p>
+                <p class="tags"><span class="tag"><span class="en">Interaction &amp; full-duplex</span><span class="zh">交互与全双工</span></span></p>
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.10891">Beyond Voice Activity: Robust Turn-Taking Prediction for Full-Duplex Speech Interaction with Real User Conversations</a></h3>
+                <p class="authors">Heyang Liu et al. · Shanghai Jiao Tong University &amp; Ant Group · <a href="https://arxiv.org/abs/2612.10891">arXiv:2612.10891</a></p>
+                <p class="why"><span class="en">Shows that existing turn-taking predictors lean too much on acoustic cues once they meet real user recordings, and proposes RoCS-Turn, which adds incremental ASR text and dialogue history to acoustic features and predicts the interaction state every 160 ms. A resumption head estimates whether the user will keep talking within several horizons, so the system can wait through pauses. Trained on about 6,090 hours and tested on six continuous-dialogue sets. Mandarin only, and the real user recordings will not be released.</span><span class="zh">指出现有话轮预测模型在真实用户录音上过度依赖声学线索，并提出 RoCS-Turn：在声学特征之外加入流式 ASR 文本和对话历史，每 160 毫秒预测一次交互状态。额外的“续说”预测头估计用户在多个时间窗内是否会继续说话，使系统能在停顿中合理等待。训练数据约 6,090 小时，在六个连续对话测试集上评估。仅覆盖普通话，真实用户录音不会公开。</span></p>
+                <p class="tags"><span class="tag"><span class="en">Interaction &amp; full-duplex</span><span class="zh">交互与全双工</span></span></p>
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.11004">AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue</a></h3>
+                <p class="authors">Yijing Chen et al. · Renmin University of China &amp; Xiaomi · <a href="https://arxiv.org/abs/2612.11004">arXiv:2612.11004</a></p>
+                <p class="why"><span class="en">A benchmark that scores both when an assistant should change behavior and when it should keep going, along three axes: speaking or silent, audio or visual cue, change or preserve. Nine tasks over 845 clips from Ego4D and web videos. The best system (MOSS-Live) reaches an overall score of only 51.8; decisions are still driven mostly by audio, and visual cues while the assistant is speaking are the hardest case.</span><span class="zh">一个同时考察“该改变行为”和“该保持当前行为”的全双工音视频基准，按三个维度组织：说话/静默、音频/视觉线索、改变/保持。共九项任务、845 段来自 Ego4D 和网络视频的片段。表现最好的系统（MOSS-Live）总分也只有 51.8；现有系统的决策仍主要依赖音频，助手说话时对视觉线索的响应最难。</span></p>
+                <p class="tags"><span class="tag"><span class="en">Interaction &amp; full-duplex</span><span class="zh">交互与全双工</span></span></p>
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.09175">Mocktail2Vec: Speech Pretraining Without Isolated Sources</a></h3>
+                <p class="authors">Yazan Othman et al. · Technion · <a href="https://arxiv.org/abs/2612.09175">arXiv:2612.09175</a></p>
+                <p class="why"><span class="en">Self-supervised speech pretraining that never needs clean single-speaker audio: the student sees a masked sum of two real mixtures and must produce streams that regroup into the EMA teacher&#x27;s representation of each mixture. Trained on mixtures only, the base-size model sets the best results on several TS-SUPERB tasks and reaches 9.68% cpWER on Libri2Mix multi-speaker ASR (13.7% for Cocktail HuBERT base). This makes pretraining on in-the-wild multi-speaker recordings possible.</span><span class="zh">无需干净单人语音的自监督预训练：学生模型看到两段真实混合语音相加后的掩码版本，需要输出可重新分组、对应 EMA 教师对每段混合语音表征的多路表示。仅用混合语音训练的 base 规模模型在多项 TS-SUPERB 任务上取得最好成绩，Libri2Mix 多说话人 ASR 的 cpWER 为 9.68%（Cocktail HuBERT base 为 13.7%）。这为直接在真实多人录音上预训练打开了可能。</span></p>
+                <p class="tags"><span class="tag"><span class="en">ASR &amp; front end</span><span class="zh">语音识别与前端</span></span></p>
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.11378">SitCom: Scaling Egocentric Multi-Party Spoken Dialogue for Situated Communication Assistance</a></h3>
+                <p class="authors">Heeseung Yun et al. · Seoul National University &amp; NVIDIA · <a href="https://arxiv.org/abs/2612.11378">arXiv:2612.11378</a></p>
+                <p class="why"><span class="en">Frames a new task: an assistant that listens alongside the user in a live multi-party conversation and answers questions while it unfolds. Builds a corpus of 15.8k synthesized hours (rendered in 3D scenes with directional sources) plus 144 real hours, a 4.2k-item human-validated benchmark, and a perceive-then-respond baseline. In-the-moment questions stay hard even for frontier models and even with ground-truth transcripts. NeurIPS 2026.</span><span class="zh">提出新任务：助手在真实多人对话中与用户“一起听”，并在对话进行中即时回答问题。构建了 15.8k 小时合成数据（在 3D 场景中按声源方向渲染）加 144 小时真实录音的语料、4.2k 条人工校验的评测集，以及“先感知后回答”的基线。即时提问即使对前沿模型、即使给出真实转写也依然困难。NeurIPS 2026。</span></p>
+                <p class="tags"><span class="tag"><span class="en">Speech LLMs &amp; omni</span><span class="zh">语音大模型</span></span></p>
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.10637">SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs</a></h3>
+                <p class="authors">Donghun Kang et al. · Seoul National University · <a href="https://arxiv.org/abs/2612.10637">arXiv:2612.10637</a></p>
+                <p class="why"><span class="en">Instead of feeding multichannel features into an audio LLM, the model hears mono audio and calls signal-processing tools on the full multichannel recording, choosing the time window for each call. Trained with SFT on 14,990 tool-use trajectories and then GRPO, the 7B model beats Spatial-Omni-7B with about 52x fewer spatial QA examples, keeps general audio understanding, and moves to six-channel input by swapping tools. Tool calls add latency.</span><span class="zh">不把多通道特征直接输入音频大模型，而是让模型只听单声道音频，再调用信号处理工具分析完整的多通道录音，并由模型选择每次调用的时间窗。先用 14,990 条工具调用轨迹做 SFT，再用 GRPO 训练；7B 模型用约 1/52 的空间问答数据超过 Spatial-Omni-7B，保留了通用音频理解能力，换用工具实现即可迁移到六通道输入。代价是工具调用带来额外延迟。</span></p>
+                <p class="tags"><span class="tag"><span class="en">Speech LLMs &amp; omni</span><span class="zh">语音大模型</span></span></p>
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.08475">Spero-1: An open-weight English text-to-speech system with zero-MOS post-training, defect-gated synthesis, and lossless Triton serving</a></h3>
+                <p class="authors">Sezgin Saygili et al. · <a href="https://arxiv.org/abs/2612.08475">arXiv:2612.08475</a></p>
+                <p class="why"><span class="en">An unusually detailed engineering report. A pre-registered check found that a reference-free MOS panel tracked voice identity rather than quality, so post-training uses only physical and dual-ASR rewards (DPO and GRPO on Qwen3-TTS-1.7B LoRAs, 6.65 H100-hours), cutting Whisper WER by about a third. Weights and the full serving stack are Apache-2.0, and negative results are reported. Only two US English voices; leaderboard figures are snapshots.</span><span class="zh">一份非常详尽的工程报告。作者预先登记的验证发现，无参考 MOS 评分更多反映音色身份而非音质，因此后训练只用物理指标和双 ASR 奖励（在 Qwen3-TTS-1.7B 的 LoRA 上做 DPO 与 GRPO，共 6.65 个 H100 小时），Whisper WER 降低约三分之一。权重和完整推理服务栈以 Apache-2.0 开源，并报告了负面结果。仅有两个美式英语音色；排行榜数据为某一时点的快照。</span></p>
+                <p class="tags"><span class="tag"><span class="en">TTS &amp; generation</span><span class="zh">语音合成与生成</span></span></p>
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.10316">Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models</a></h3>
+                <p class="authors">Jia-Kai Dong et al. · National Taiwan University &amp; UCLA · <a href="https://arxiv.org/abs/2612.10316">arXiv:2612.10316</a></p>
+                <p class="why"><span class="en">Finds that audio jailbreaks optimized against an undefended model mostly stop working once test-time defenses are added, and that perturbation domain and extent matter for transfer. The proposed Cloak combines full-utterance log-Mel perturbations with a loss that pushes hidden states toward a compliance region, reaching 64.5%, 79.4% and 40.1% mean defended success on Qwen2-Audio, Kimi-Audio and Qwen2.5-Omni. White-box setting; code released. Relevant to anyone serving speech LLMs.</span><span class="zh">发现针对无防御模型优化的音频越狱攻击，在加入推理时防御后大多失效，扰动的作用域和范围决定了迁移效果。提出的 Cloak 结合整句 log-Mel 扰动和把隐藏状态推向“顺从区域”的损失，在 Qwen2-Audio、Kimi-Audio 和 Qwen2.5-Omni 上的防御平均攻击成功率分别为 64.5%、79.4% 和 40.1%。白盒设定，代码已公开。对提供语音大模型服务的团队有参考价值。</span></p>
+                <p class="tags"><span class="tag"><span class="en">Speech LLMs &amp; omni</span><span class="zh">语音大模型</span></span></p>
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.11226">ELLSA-Bench: Towards Omnimodal Benchmarking of Closed-Loop Human-Scene-Robot Interaction</a></h3>
+                <p class="authors">Renrui Zhang et al. · CASIA &amp; Tsinghua University · <a href="https://arxiv.org/abs/2612.11226">arXiv:2612.11226</a></p>
+                <p class="why"><span class="en">Takes full-duplex interaction into embodied settings: a closed-loop simulated benchmark where humans communicate through speech, body motion, gestures and lip movement, and robots must listen and watch while speaking and acting. 40 atomic scenarios, with two baselines (a streaming end-to-end audio-visual-action model and an agent framework). Models follow explicit verbal instructions but struggle to coordinate modalities and act on non-verbal cues. Data on Hugging Face; simulation only.</span><span class="zh">把全双工交互带入具身场景：一个闭环仿真基准，人类通过语音、肢体动作、手势和唇动交流，机器人需要在说话和行动的同时继续听和看。包含 40 个原子场景，并提供两个基线（流式端到端音视频-动作模型和基于 agent 的框架）。模型能执行明确的语言指令，但难以协调多模态、对非语言线索作出反应。数据已发布在 Hugging Face，目前仅限仿真。</span></p>
+                <p class="tags"><span class="tag"><span class="en">Interaction &amp; full-duplex</span><span class="zh">交互与全双工</span></span></p>
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.10594">AccentGrad: Diffusion-Based Accent Conversion with Density Ratio Guidance and Phonetic Embedding Conversion</a></h3>
+                <p class="authors">Hirokazu Kameoka et al. · NTT · <a href="https://arxiv.org/abs/2612.10594">arXiv:2612.10594</a></p>
+                <p class="why"><span class="en">Reference-free accent conversion trained without parallel data. The reverse diffusion is guided by the density ratio between target-accent and non-target-accent speech, and the phonetic conditioning is itself converted toward the target accent. Accepted to IEEE TASLP, from Hirokazu Kameoka&#x27;s group at NTT. The authors note remaining trade-offs with content and speaker-identity preservation.</span><span class="zh">无需平行数据、推理时也不需要目标口音参考的口音转换。用目标口音与非目标口音语音的密度比引导反向扩散，同时把音素条件表示向目标口音转换。已被 IEEE TASLP 接收，来自 NTT 亀岡弘和团队。作者指出，在内容保持和说话人身份保持上仍有取舍。</span></p>
+                <p class="tags"><span class="tag"><span class="en">TTS &amp; generation</span><span class="zh">语音合成与生成</span></span></p>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="more">
+          <h2 id="more"><span class="en">30 more to read</span><span class="zh">延伸阅读</span></h2>
+          <div class="section-body">
+            <ol class="pubs digest-papers">
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.10275">One Voice, Unlimited Singing: Zero-Shot Speech-Based Singing Voice Cloning</a></h3>
+                <p class="authors">Chaolei Han et al. · <a href="https://arxiv.org/abs/2612.10275">arXiv:2612.10275</a></p>
+                <p class="why"><span class="en">Training-free singing in an unseen speaker&#x27;s voice from a short speech reference, by steering a pretrained music generator; AAAI 2027, code released.</span><span class="zh">无需训练，借助预训练音乐生成模型，仅凭一段说话录音即可用陌生人的声音唱歌；AAAI 2027，代码已公开。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.09697">Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis</a></h3>
+                <p class="authors">Zhenqi Jia et al. · <a href="https://arxiv.org/abs/2612.09697">arXiv:2612.09697</a></p>
+                <p class="why"><span class="en">Empathic conversational TTS that reconciles fast affective and slower cognitive empathy before generation, then uses GRPO with quality and emotion rewards; AAAI 2027.</span><span class="zh">共情对话语音合成：先协调快速的情感共情与深层的认知共情，再用带音质和情感奖励的 GRPO 优化生成；AAAI 2027。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.08104">Do We Need Autoregression for Token-Based Speech Enhancement?</a></h3>
+                <p class="authors">Jingyi Li et al. · Concordia University &amp; Mila · <a href="https://arxiv.org/abs/2612.08104">arXiv:2612.08104</a></p>
+                <p class="why"><span class="en">Parallel prediction of clean codec tokens from WavLM features matches autoregressive enhancement on DNS 2020 at much lower cost; a useful data point for codec-based front ends.</span><span class="zh">从 WavLM 特征并行预测干净的编解码 token，在 DNS 2020 上与自回归增强效果相当而计算量小得多，对基于编解码器的前端很有参考价值。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.10640">Pikaia Chord: Strictly Causal Cross-Architecture Stereo Transformers for Full-Duplex Turn-Taking</a></h3>
+                <p class="authors">Xuanxuan Lin · Pikaia AI · <a href="https://arxiv.org/abs/2612.10640">arXiv:2612.10640</a></p>
+                <p class="why"><span class="en">A causal stereo turn-taking ensemble that ranks first on interruption and second on end-of-turn on the Sesame TurnBench v1 test leaderboard, with careful notes on how the metric counts events.</span><span class="zh">因果的双声道话轮预测集成模型，在 Sesame TurnBench v1 测试榜上打断检测第一、话轮结束检测第二，并细致说明了指标如何计数。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.10604">Speak Better via Simultaneous Listening and Speaking in Unified Decoder-Only LLMs</a></h3>
+                <p class="authors">Chung Tran et al. · NAIST · <a href="https://arxiv.org/abs/2612.10604">arXiv:2612.10604</a></p>
+                <p class="why"><span class="en">Revives the machine speech chain inside one decoder-only LLM that does both TTS and ASR, using unpaired data in a loop to improve low-resource TTS.</span><span class="zh">在一个同时做 TTS 和 ASR 的仅解码器大模型中重现“机器语音链”，用非配对数据循环自我提升低资源 TTS。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.10578">Lightweight Structured Chain-of-Thought Learning for Low-Resource Taiwanese Hokkien ASR</a></h3>
+                <p class="authors">Wei-Jun Mao et al. · <a href="https://arxiv.org/abs/2612.10578">arXiv:2612.10578</a></p>
+                <p class="why"><span class="en">A short rule-based prefix before transcription helps low-resource ASR; ablations suggest it works as a decoding regularizer rather than as reasoning, since even an empty placeholder helps.</span><span class="zh">在转写前加一段基于规则的简短前缀即可提升低资源 ASR；消融显示连空占位符都有效，说明它起的是解码正则化作用而非推理。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.11176">OmniDeBERTa: Replacing Modality Towers with One Efficient Encoder that Embeds, Decides and Writes across Text, Images and Speech</a></h3>
+                <p class="authors">Mykhailo Shtopko et al. · Knowledgator · <a href="https://arxiv.org/abs/2612.11176">arXiv:2612.11176</a></p>
+                <p class="why"><span class="en">One compact encoder with per-modality FFN experts handles text, images and speech, distilled from a multi-tower teacher; it can also transcribe LibriSpeech without a decoder.</span><span class="zh">一个带模态专属 FFN 专家的紧凑编码器统一处理文本、图像和语音，由多塔教师模型蒸馏；无需解码器也能转写 LibriSpeech。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.09747">Omni2Vec: From Omni-Modal Language Models to Unified Embeddings</a></h3>
+                <p class="authors">Xuan Lu et al. · Eastern Institute of Technology, Ningbo · <a href="https://arxiv.org/abs/2612.09747">arXiv:2612.09747</a></p>
+                <p class="why"><span class="en">A fully open recipe for turning omni LLMs into any-to-any retrieval embeddings, including audio, with all data, logs and checkpoints released.</span><span class="zh">把全模态大模型转为任意模态检索嵌入（含音频）的完全开源方案，公开了数据、训练日志和检查点。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.10491">Modality-Decoupled Activation Steering for Hallucination Reduction in Audio-Visual Large Language Models</a></h3>
+                <p class="authors">Ziqi Zhou et al. · <a href="https://arxiv.org/abs/2612.10491">arXiv:2612.10491</a></p>
+                <p class="why"><span class="en">Separate audio and visual steering vectors, applied with per-layer weights, reduce hallucinations in audio-visual LLMs more than a single steering vector.</span><span class="zh">分别为音频和视觉构建引导向量并按层加权施加，比单一引导向量更能减少音视频大模型的幻觉。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.10648">ACMAudio: Navigating Reference-Induced Desynchronization in Audio-Conditioned Video-to-Audio Generation</a></h3>
+                <p class="authors">Insung Lee et al. · <a href="https://arxiv.org/abs/2612.10648">arXiv:2612.10648</a></p>
+                <p class="why"><span class="en">Identifies a trade-off where adding a reference audio hurts audio-visual sync, and redesigns the conditioning to manage it; AAAI 2027, code released.</span><span class="zh">发现加入参考音频会损害音画同步的取舍关系，并重新设计条件注入来控制它；AAAI 2027，代码已公开。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.08872">LyCodec: Scaling Neural Audio Codecs for High-Bitrate Music Streaming with Coordinated Band Modeling</a></h3>
+                <p class="authors">Lixing He et al. · <a href="https://arxiv.org/abs/2612.08872">arXiv:2612.08872</a></p>
+                <p class="why"><span class="en">A band-split spectrogram codec for 124 kbps music with mobile playback tests; a rare look at the high-bitrate end of neural codecs.</span><span class="zh">面向 124 kbps 音乐的分频带频谱编解码器，并做了移动端播放测试；少见地关注神经编解码器的高码率一端。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.10455">Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music</a></h3>
+                <p class="authors">Xiaoyi Chen et al. · <a href="https://arxiv.org/abs/2612.10455">arXiv:2612.10455</a></p>
+                <p class="why"><span class="en">Shows speaker-verification models fail on synthetic singing and that mixed real-synthetic training closes much of the gap; relevant to voice-cloning safeguards.</span><span class="zh">显示说话人验证模型在合成歌声上失效，而真实与合成混合训练能大幅缩小差距，对声音克隆的防护有参考意义。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.10498">Continual Multilingual Automatic Speech Recognition Expansion via Identity-Guided Acoustic Modulation</a></h3>
+                <p class="authors">Hong Han et al. · <a href="https://arxiv.org/abs/2612.10498">arXiv:2612.10498</a></p>
+                <p class="why"><span class="en">Adds new languages to a frozen-encoder Whisper with a decoder-independent language router and language-specific acoustic modulation; AAAI 2027.</span><span class="zh">在冻结编码器的 Whisper 上通过独立于解码器的语种路由和语种专属声学调制持续扩展新语言；AAAI 2027。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.11193">Adversarial Vulnerabilities of Neural Audio Codecs in Waveform Reconstruction and Downstream Tasks</a></h3>
+                <p class="authors">Tomoki Tanaka et al. · <a href="https://arxiv.org/abs/2612.11193">arXiv:2612.11193</a></p>
+                <p class="why"><span class="en">White-box attacks degrade both codec reconstruction and token-based ASR far more than noise; a reminder that codec tokens are an attack surface.</span><span class="zh">白盒攻击对编解码器重建和基于 token 的 ASR 的破坏远大于随机噪声，提醒编解码 token 本身也是攻击面。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.11555">It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication</a></h3>
+                <p class="authors">Portia Wang et al. · <a href="https://arxiv.org/abs/2612.11555">arXiv:2612.11555</a></p>
+                <p class="why"><span class="en">A 34-person study finds that making an agent sound like you is not the same as being willing to let it speak for you; useful for personal voice agents.</span><span class="zh">34 人的用户研究发现，让 agent 说话像自己并不等于愿意让它代表自己发言，对个人语音 agent 的设计有启发。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.11568">What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction</a></h3>
+                <p class="authors">Yang Liu et al. · <a href="https://arxiv.org/abs/2612.11568">arXiv:2612.11568</a></p>
+                <p class="why"><span class="en">A 40k-turn benchmark for predicting what the user will focus on next; front-loading that content cuts dialogue turns. Directly relevant to how voice assistants order spoken answers.</span><span class="zh">4 万轮对话的基准，预测用户下一步关注点；把这些内容前置可以减少对话轮数，与语音助手如何安排口头回答顺序直接相关。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.09197">Designing and Evaluating Stagnation-aware Proactive LLM Agent in Group Brainstorming</a></h3>
+                <p class="authors">Keru Wang et al. · <a href="https://arxiv.org/abs/2612.09197">arXiv:2612.09197</a></p>
+                <p class="why"><span class="en">A proactive agent that detects when group ideation stalls and steps in; design lessons on when to intervene apply to proactive speaking.</span><span class="zh">能察觉小组头脑风暴陷入停滞并主动介入的 agent，关于何时介入的设计经验也适用于主动发言。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.08826">PIPA: Profile-Inferred Personalization Adaptation for Proactive Agent</a></h3>
+                <p class="authors">Lam Nguyen et al. · <a href="https://arxiv.org/abs/2612.08826">arXiv:2612.08826</a></p>
+                <p class="why"><span class="en">Learns per-user receptivity profiles to decide between staying silent, asking, suggesting or acting, improving proactive timing.</span><span class="zh">学习每个用户的接受偏好画像，在保持沉默、询问、建议和直接行动之间做选择，改善主动介入时机。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.11602">MIRAGE: Unlocking Proactive Video Understanding from Image Streams</a></h3>
+                <p class="authors">Moritz Böhle et al. · <a href="https://arxiv.org/abs/2612.11602">arXiv:2612.11602</a></p>
+                <p class="why"><span class="en">Synthetic data with exact reply times teaches a streaming video assistant when to speak, and frame-by-frame cross-attention keeps image tokens out of the KV cache.</span><span class="zh">用回复时刻精确已知的合成数据教流式视频助手何时开口，并用逐帧交叉注意力让图像 token 不进入 KV 缓存。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.11121">Later-Use Memory: Attention While Watching Decides What a Streaming Video Model Keeps</a></h3>
+                <p class="authors">Rena Gao et al. · <a href="https://arxiv.org/abs/2612.11121">arXiv:2612.11121</a></p>
+                <p class="why"><span class="en">A training-free rule that keeps the tokens a model attended to shortly after seeing them; the idea maps to memory for long streaming audio.</span><span class="zh">一种免训练规则：保留模型在刚看到后几秒内关注过的 token，这一思路可迁移到长时流式音频的记忆管理。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.08816">Motion Streaming Needs Less History: A Future-Driven Model for Real-Time Responsive Human Motion and Interaction Generation</a></h3>
+                <p class="authors">Yingzhao Jian et al. · <a href="https://arxiv.org/abs/2612.08816">arXiv:2612.08816</a></p>
+                <p class="why"><span class="en">Argues streaming generation should rely less on history and more on future guidance to stay responsive; a transferable idea for streaming speech generation.</span><span class="zh">认为流式生成应少依赖历史、多依赖对未来的引导以保持响应性，这一思路可迁移到流式语音生成。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.08038">LAGEN: Are Vision-Language Agents Latency Aware?</a></h3>
+                <p class="authors">Talha Chafekar et al. · <a href="https://arxiv.org/abs/2612.08038">arXiv:2612.08038</a></p>
+                <p class="why"><span class="en">When the environment keeps running during inference, VLA policies keep a median of 6.6% of their zero-latency return; profiles and replays real deployment delays.</span><span class="zh">环境在推理期间继续运行时，VLA 策略回报的中位数只剩零延迟时的 6.6%；论文对真实部署延迟做了建模与回放。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.08593">LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?</a></h3>
+                <p class="authors">Prince Zizhuang Wang et al. · <a href="https://arxiv.org/abs/2612.08593">arXiv:2612.08593</a></p>
+                <p class="why"><span class="en">Agent tasks that run on the world&#x27;s own clock, at several tempos and with a paused control; the same question full-duplex systems face.</span><span class="zh">让 agent 任务按真实世界时钟运行，并支持多种节奏和暂停对照，正是全双工系统面临的同类问题。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.10178">Prefill Does Not Need the Full FFN</a></h3>
+                <p class="authors">Zhiyuan Wang et al. · <a href="https://arxiv.org/abs/2612.10178">arXiv:2612.10178</a></p>
+                <p class="why"><span class="en">Activating only part of the FFN channels during prefill (removing 37.5% to 50%) preserves quality; a simple lever for first-token latency.</span><span class="zh">预填充阶段只激活部分 FFN 通道（去掉 37.5% 到 50%）仍能保持质量，是降低首 token 延迟的简单手段。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.10955">CrossReplay: Prefix Caching Across Hybrid Language Models</a></h3>
+                <p class="authors">Zimo Zhang et al. · <a href="https://arxiv.org/abs/2612.10955">arXiv:2612.10955</a></p>
+                <p class="why"><span class="en">Reconstructs recurrent cache state on demand so hybrid models can share prefixes across models, avoiding repeated prefill in multi-agent pipelines.</span><span class="zh">按需重建循环状态缓存，使混合架构模型之间可以共享前缀，避免多 agent 流程中重复预填充。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.08976">Transport KL: Sampler-Side Regularization for Off-Policy Language Model Reinforcement Learning</a></h3>
+                <p class="authors">Ximeng Meng et al. · <a href="https://arxiv.org/abs/2612.08976">arXiv:2612.08976</a></p>
+                <p class="why"><span class="en">A sampler-side proximal penalty for asynchronous RL that targets the training-inference mismatch behind collapses.</span><span class="zh">针对异步强化学习的采样端近端约束，处理导致训练崩溃的训练-推理不一致问题。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.11064">Beyond Chance: Measuring and Reducing Within-Task Forgetting in RLVR</a></h3>
+                <p class="authors">Zhijie Xia et al. · <a href="https://arxiv.org/abs/2612.11064">arXiv:2612.11064</a></p>
+                <p class="why"><span class="en">A careful measurement of forgetting within an RLVR run: it builds up after accuracy plateaus and is linked to optimizer update noise.</span><span class="zh">细致测量 RLVR 训练过程中的遗忘：遗忘主要在准确率进入平台期后累积，并与优化器更新噪声有关。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.11346">cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding</a></h3>
+                <p class="authors">Qi He et al. · <a href="https://arxiv.org/abs/2612.11346">arXiv:2612.11346</a></p>
+                <p class="why"><span class="en">Sequential contiguous parallel decoding for causal diffusion LMs, with exact trajectory likelihoods for RL; relevant to parallel token generation in speech.</span><span class="zh">为因果扩散语言模型采用顺序的连续并行解码，并给出可精确计算的轨迹似然用于强化学习，对语音中的并行 token 生成有参考价值。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.10089">Learning from Failed Branches for Conflict-Driven Test-Time Reasoning</a></h3>
+                <p class="authors">Xin Zhang et al. · <a href="https://arxiv.org/abs/2612.10089">arXiv:2612.10089</a></p>
+                <p class="why"><span class="en">Brings conflict-driven clause learning to LLM reasoning: failed branches become stored constraints that prune later search.</span><span class="zh">把冲突驱动的子句学习引入大模型推理：失败分支被提炼成约束保存下来，用于剪枝后续搜索。</span></p>
+                
+              </li>
+              <li>
+                <h3><a href="https://arxiv.org/abs/2612.11484">MiniMax-M4: Scaling Model Intelligence Under Compute Constraints</a></h3>
+                <p class="authors">Alan Shen et al. · MiniMax · <a href="https://arxiv.org/abs/2612.11484">arXiv:2612.11484</a></p>
+                <p class="why"><span class="en">Report on an open-weight, natively multimodal 2.74T-parameter MoE (66B active, 1M context), with SSD-offloaded KV caches and large-scale RL.</span><span class="zh">开放权重的原生多模态 MoE 模型技术报告：总参数 2.74T、激活 66B、上下文 1M，包含 KV 缓存卸载到 SSD 和大规模强化学习。</span></p>
+                
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <nav class="day-nav day-nav-bottom" aria-label="Other days">
+          <a href="../2026-12/2026-12-02.html" rel="prev">← <span class="en">2 December 2026</span><span class="zh">2026年12月2日</span></a>
+          <a href="../"><span class="en">All digests</span><span class="zh">全部日期</span></a>
+          <span></span>
+        </nav>
+      </main>
+
+      <footer>
+        <span><span class="en">© 2026 Zhizheng Wu</span><span class="zh">© 2026 武执政</span> · <a href="../../digest/feed.xml">RSS</a></span>
+        <a href="../../index.html"><span class="en">Home</span><span class="zh">返回首页</span></a>
+      </footer>
+    </div>
+    <script src="../../site.js?v=20261129"></script>
+  </body>
+</html>
